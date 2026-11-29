@@ -1,6 +1,6 @@
 {
   "name": "@mcpg-dev/pulumi-crds",
-  "version": "0.1.0-rc.18",
+  "version": "0.1.0-rc.20",
   "keywords": [
     "pulumi",
     "kubernetes",
