@@ -1,6 +1,6 @@
 {
   "name": "@mcpg-dev/pulumi-crds",
-  "version": "0.1.0-rc.23",
+  "version": "0.1.0-rc.25",
   "keywords": [
     "pulumi",
     "kubernetes",
@@ -16,10 +16,10 @@
     "postinstall": "node ./scripts/postinstall.js"
   },
   "dependencies": {
-    "@pulumi/kubernetes": "4.35.0",
-    "@pulumi/pulumi": "^3.278.0",
+    "@pulumi/kubernetes": "4.35.2",
+    "@pulumi/pulumi": "^3.280.0",
     "@types/node": "^20",
-    "glob": "^14.0.7",
+    "glob": "^14.0.9",
     "shell-quote": "^1.12.0",
     "typescript": "^4.7.0"
   },
